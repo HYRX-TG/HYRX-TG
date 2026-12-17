@@ -32,7 +32,7 @@ Agent · RAG · 大模型推理部署
 | **AIOps / 智能运维** | [aiops-roadmap](https://github.com/HYRX-TG/aiops-roadmap) |
 | **Agent / RAG 落地** | [embroidery-agent](https://github.com/HYRX-TG/embroidery-agent) |
 | **模型训练与微调** | [qwen3-medical-sft](https://github.com/HYRX-TG/qwen3-medical-sft) |
-| **推理部署与调优** | [strata-inference-tuning](https://github.com/HYRX-TG/strata-inference-tuning) |
+| **推理部署与调优** | [strata-inference-tuning](https://github.com/HYRX-TG/strata-inference-tuning) · [local-llm-console](https://github.com/HYRX-TG/local-llm-console) |
 | **内容沉淀** | [技术博客](https://hyrx-tg.github.io/) · [图床 tbt_images](https://github.com/HYRX-TG/tbt_images) |
 
 ## 技术栈

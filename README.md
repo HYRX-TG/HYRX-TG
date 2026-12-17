@@ -23,6 +23,17 @@ Agent · RAG · 大模型推理部署
 | **[aiops-roadmap](https://github.com/HYRX-TG/aiops-roadmap)** | AIOps 智能告警研判闭环：9 类告警源 → 指纹去重/门控降噪 → P0–P3 分流 → RAG 检索 → LLM 研判 → 护栏审批，附 13 区 300 节点知识图谱前端 | 压测降噪 **67.9%**；进模型仅 **18.5%**；12 场景盲测研判 **10/24 → 24/24** |
 | **[embroidery-agent](https://github.com/HYRX-TG/embroidery-agent)** | 知绣坊：刺绣企业**私有化双大脑**客服 Agent（云端 API + 本地 Qwen），BM25+FAISS 混合检索 + 多 Agent 编排 + LoRA 微调 | 数据不出内网；**146 条**黄金评测集；LoRA 训练 loss **2.44 → 2.10** |
 | **[qwen3-medical-sft](https://github.com/HYRX-TG/qwen3-medical-sft)** | Qwen3-0.6B 中文医疗 R1 推理风格微调 | **12G** 消费级显卡可完整训练 |
+| **[strata-inference-tuning](https://github.com/HYRX-TG/strata-inference-tuning)** | 本地大模型推理性能调优实战：从基线、假设、实验到结论的完整方法论 | 实测推翻 5 项主流优化；确认原厂配置局部最优；定位到引擎架构才是瓶颈 |
+
+## 项目分类导航
+
+| 方向 | 项目 |
+| :-- | :-- |
+| **AIOps / 智能运维** | [aiops-roadmap](https://github.com/HYRX-TG/aiops-roadmap) |
+| **Agent / RAG 落地** | [embroidery-agent](https://github.com/HYRX-TG/embroidery-agent) |
+| **模型训练与微调** | [qwen3-medical-sft](https://github.com/HYRX-TG/qwen3-medical-sft) |
+| **推理部署与调优** | [strata-inference-tuning](https://github.com/HYRX-TG/strata-inference-tuning) |
+| **内容沉淀** | [技术博客](https://hyrx-tg.github.io/) · [图床 tbt_images](https://github.com/HYRX-TG/tbt_images) |
 
 ## 技术栈
 
